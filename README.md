@@ -82,7 +82,7 @@ through machine learning and image classification.
 
 ## 📸 Project Screenshots
 
-Screenshots will be added soon.
+![Dashboard](screenshots/dashboard.png)
 
 ## 👨‍💻 Developer
 
